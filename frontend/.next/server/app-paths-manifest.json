@@ -1,0 +1,5 @@
+{
+  "/integrations/page": "app/integrations/page.js",
+  "/page": "app/page.js",
+  "/patient/intake/page": "app/patient/intake/page.js"
+}
